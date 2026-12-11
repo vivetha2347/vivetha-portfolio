@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website showcasing skills, projects and education." />
+  <title>My Portfolio | Computer Science Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">portfolio<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1>Hello, I'm VIVETHA D <span class="gradient-text"></span><br> I build things for the web.</h1>
+        <p class="hero-description">I'm a Computer Science student who enjoys turning ideas into useful, easy-to-use digital experiences. Welcome to my portfolio!</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>📍 Salem, Tamil Nadu</span><span>🎓 BE Computer Science</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative abstract portfolio illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="avatar">YN</div>
+          <div class="card-lines"><i></i><i></i><i></i></div>
+          <div class="code-chip">&lt;developer /&gt;</div>
+        </div>
+        <span class="float-tag tag-one">HTML · CSS</span><span class="float-tag tag-two">JavaScript</span>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">myself.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I am an enthusiastic student learning software development and problem-solving.</p>
+        <div class="about-detail"><p>I enjoy learning programming concepts, building practical projects, and exploring new technologies. My goal is to keep improving my skills and contribute to meaningful software projects.</p><p class="muted">Replace this paragraph with your own introduction, interests and career goal.</p></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / WHAT I KNOW</p><h2>Skills & <span class="gradient-text">tools.</span></h2></div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript</p><span class="skill-level">Learning & building</span></article>
+          <article class="skill-card"><div class="skill-icon">⚙</div><h3>Backend</h3><p>Node.js · Express.js</p><span class="skill-level">Learning & building</span></article>
+          <article class="skill-card"><div class="skill-icon">▤</div><h3>Database</h3><p>MongoDB · DBMS basics</p><span class="skill-level">Learning & building</span></article>
+          <article class="skill-card"><div class="skill-icon">◇</div><h3>Programming</h3><p>Java · C · Python (edit as applicable)</p><span class="skill-level">Add your actual skills</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects I've <span class="gradient-text">built.</span></h2><p class="section-intro">A few examples to get started. Replace these with projects you have actually completed.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-visual visual-purple"><span>01</span><b>🛍️</b></div><div class="project-content"><p class="project-type">WEB DEVELOPMENT</p><h3>Online Shopping System</h3><p>A sample e-commerce concept with product listings, cart flow and a simple user experience.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <article class="project-card"><div class="project-visual visual-green"><span>02</span><b>📚</b></div><div class="project-content"><p class="project-type">DATABASE APPLICATION</p><h3>Library Management</h3><p>A sample system concept to organize books, member information and borrowing records.</p><div class="tags"><span>Java</span><span>DBMS</span><span>SQL</span></div></div></article>
+        <article class="project-card"><div class="project-visual visual-orange"><span>03</span><b>🌐</b></div><div class="project-content"><p class="project-type">FULL-STACK DEVELOPMENT</p><h3>Personal Portfolio</h3><p>This portfolio website with a responsive interface and a MongoDB-powered contact form.</p><div class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">04 / MY JOURNEY</p><h2>Education & <span class="gradient-text">learning.</span></h2></div>
+        <div class="education-card"><div class="edu-mark">🎓</div><div><p class="project-type">UNDERGRADUATE</p><h3>Bachelor of Engineering – Computer Science</h3><p class="muted">Your College Name · Your Study Years</p><p>Relevant learning: Programming, Data Structures, Database Management Systems, Software Engineering and Web Development.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-copy"><p class="eyebrow">05 / SAY HELLO</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p>Send a message using the form. The backend stores submitted messages in MongoDB when configured.</p><div class="contact-note">✉️ your.email@example.com <small>Replace with your professional email.</small></div></div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">your name</label><input id="name" name="name" type="text" placeholder="Enter VIVETHA D" maxlength="80" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" maxlength="120" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message..." maxlength="2000" required></textarea>
+        <button class="button primary submit-button" type="submit">Send message <span>↗</span></button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">portfolio<span>.</span></a><p>Designed and built as a learning project · <span id="year"></span></p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
